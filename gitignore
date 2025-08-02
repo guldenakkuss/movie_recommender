@@ -1,0 +1,28 @@
+# Sanal ortamlar
+.venv/
+venv/
+
+# Otomatik oluşan dosyalar
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE dosyaları
+.vscode/
+.idea/
+
+# Loglar
+*.log
+
+# Build klasörleri
+.dist/
+build/
+dist/
+
+# Model ve veri dosyalarını ignore etmek isteyebilirsin ama genellikle küçük veri setleri (csv, pkl) repoya eklenebilir.
+# Eğer büyük dosyalar veya gizli veri varsa aşağıya ekle:
+# data/
+# model/svd_model.pkl
+
+# Ortam dosyası
+.env

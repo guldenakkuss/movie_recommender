@@ -1,0 +1,6 @@
+flask
+scikit-surprise
+pandas
+joblib
+flask-cors
+numpy<2
